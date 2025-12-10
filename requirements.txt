@@ -1,0 +1,14 @@
+# Claude Memory System - Python Dependencies
+
+# Vector database
+chromadb==0.4.15
+
+# Embeddings model
+sentence-transformers==2.2.2
+
+# YAML parsing
+PyYAML==6.0.1
+
+# Optional but recommended
+# tqdm  # Progress bars for ingestion
+# rich  # Pretty console output
